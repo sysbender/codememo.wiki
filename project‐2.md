@@ -2,7 +2,8 @@
 [starting project](https://github.com/sysbender/react-complete-guide-code/tree/08-practice-project/code/project-2/01-starting-project)
 
 add user and reset formcccc
-![image](https://github.com/sysbender/codememo/assets/8629059/e14cb5c3-c948-4818-8992-3ac667e91bc0)
+
+<img src="https://github.com/sysbender/codememo/assets/8629059/19de73d0-0e26-42d9-abdc-f88feca44b9a" width="50%"/>
 
 ![image](https://github.com/sysbender/codememo/assets/8629059/19de73d0-0e26-42d9-abdc-f88feca44b9a)
 
